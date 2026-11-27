@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "infinite_infinity",
+  "version": "${version}",
+  "name": "Infinite Infinity",
+  "description": "Zartobliwy mod: po odpaleniu gry pokazuje falszywy ekran 'ransomware'. To tylko obrazek - nic nie szyfruje, nie zapisuje ani nie wysyla.",
+  "authors": ["Ty"],
+  "license": "MIT",
+  "icon": "assets/infinite_infinity/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.infiniteinfinity.InfiniteInfinityClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
